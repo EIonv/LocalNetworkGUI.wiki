@@ -21,7 +21,7 @@ The requirements to run this, are stated in the requirements.txt
 
 - numpy==1.24.3 
 - Requests==2.28.2 
-- scapy==2.5.0]
+- scapy==2.5.0
 
 ## Configuration Guide
 
@@ -30,6 +30,7 @@ Once you have installed the Network GUI Application, this guide will walk you th
 ## Troubleshooting
 
 Encountering issues or errors? Don't worry! In this section, we provide troubleshooting tips and solutions for common problems that you may face while using the Network GUI Application. We cover error messages, connectivity issues, performance optimizations, and more. Check here if you need help resolving any issues.
+if you hit Exit, and it does not exit, please just Crtl+C in console.
 
 ## Frequently Asked Questions (FAQ)
 
