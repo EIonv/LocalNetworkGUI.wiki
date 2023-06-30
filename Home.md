@@ -11,6 +11,7 @@ The Network GUI Application is a user-friendly graphical interface designed to s
 - [Installation Instructions](Installation-Instructions)
 - [Configuration Guide](Configuration-Guide)
 - [Troubleshooting](Troubleshooting)
+- [Using PyInstaller to Create the Executable (Windows)](#using-pyinstaller-to-create-the-executable-windows)
 - [Frequently Asked Questions](FAQ)
 
 ## Installation Instructions
@@ -22,6 +23,10 @@ The requirements to run this, are stated in the requirements.txt
 - numpy==1.24.3 
 - Requests==2.28.2 
 - scapy==2.5.0
+
+## using-pyinstaller-to-create-the-executable-windows
+- pip install pyinstaller
+- pyinstaller --collect-submodules . --onefile App.py
 
 ## Configuration Guide
 
