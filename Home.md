@@ -24,7 +24,7 @@ The requirements to run this, are stated in the requirements.txt
 - Requests==2.28.2 
 - scapy==2.5.0
 
-## using-pyinstaller-to-create-the-executable-windows
+## Using pyinstaller to create the executable windows
 - pip install pyinstaller
 - pyinstaller --collect-submodules . --onefile App.py
 
