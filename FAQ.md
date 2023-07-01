@@ -8,7 +8,7 @@ Welcome to the Frequently Asked Questions (FAQ) page. Here, we address common qu
 A: The Network GUI Application is a user-friendly graphical interface designed to simplify network management and administration tasks. It provides features and functionalities for network configuration, monitoring, and troubleshooting.
 
 ### <span style="color: #1E90FF">Q: Which platforms does the Network GUI Application support?</span>
-A: The Network GUI Application is designed to run on Windows, macOS, and Linux operating systems. It is compatible with the latest versions of these platforms.
+A: The Network GUI Application is designed to run on Windows operating systems. Will more compatible with more platforms in the future.
 
 ### <span style="color: #1E90FF">Q: Are there any prerequisites for installing the Network GUI Application?</span>
 A: Yes, the Network GUI Application requires Python 3.7 or later to be installed on your system. Additionally, it has a few dependencies such as numpy, Requests, and scapy, which are specified in the requirements.txt file.
