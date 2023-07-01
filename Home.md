@@ -1,7 +1,7 @@
 # Network GUI Application Wiki
 
 Welcome to the Network GUI Application Wiki! This wiki serves as a comprehensive resource for understanding and utilizing our network GUI application. Whether you're a user, developer, or administrator, you'll find valuable information here to help you navigate and make the most of our application.
-
+# ![](https://github-production-user-asset-6210df.s3.amazonaws.com/102845355/250234790-4be510aa-b112-4637-8b86-f77150a1fe9f.png)
 ## What is the Network GUI Application?
 
 The Network GUI Application is a user-friendly graphical interface designed to simplify network management and administration tasks. It provides a range of features and functionalities to facilitate network configuration, monitoring, and troubleshooting. With its intuitive interface, both novice and experienced users can easily interact with network devices and services.
