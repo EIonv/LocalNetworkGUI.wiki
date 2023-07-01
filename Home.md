@@ -9,7 +9,6 @@ The Network GUI Application is a user-friendly graphical interface designed to s
 ## Table of Contents
 
 - [Installation Instructions](Installation-Instructions)
-- [Configuration Guide](Configuration-Guide)
 - [Troubleshooting](Troubleshooting)
 - [Using PyInstaller to Create the Executable (Windows)](#using-pyinstaller-to-create-the-executable-windows)
 - [Frequently Asked Questions](FAQ)
